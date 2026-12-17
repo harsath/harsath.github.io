@@ -66,6 +66,10 @@
     a:hover { text-decoration: underline; }
     li pre { display: inline; margin: 0; }
     h1 + h2 { margin-top: 1rem; }
+    table { border-collapse: collapse; margin-left: 1.25rem; }
+    td { padding: 0; vertical-align: top; }
+    td:first-child { padding-right: .5rem; white-space: nowrap; display: list-item; list-style: disc; }
+    td:nth-child(2) { padding-right: .5rem; }
   </style>
 </head>
 <body>
@@ -86,11 +90,11 @@
   </ul>
 
   <h2>Subdomains</h2>
-  <ul>
-    <li><a href="https://wiktok.harsath.com">wiktok.harsath.com</a> - TikTok-style curated feeds to doomscroll Wikipedia</li>
-    <li><a href="https://airdrop.harsath.com">airdrop.harsath.com</a> - Room-based, end-to-end encrypted file sharing between devices</li>
-    <li><a href="https://mermaid.harsath.com">mermaid.harsath.com</a> - Render and share <a href="https://mermaid.js.org/">mermaid</a> diagrams</li>
-    <li><a href="https://bin.harsath.com">bin.harsath.com</a> - Encrypted, self-destructive pastebin</li>
-  </ul>
+  <table>
+    <tr><td><a href="https://wiktok.harsath.com">wiktok.harsath.com</a></td><td>-</td><td>TikTok-style curated feeds to doomscroll Wikipedia</td></tr>
+    <tr><td><a href="https://airdrop.harsath.com">airdrop.harsath.com</a></td><td>-</td><td>Room-based, end-to-end encrypted file sharing between devices</td></tr>
+    <tr><td><a href="https://mermaid.harsath.com">mermaid.harsath.com</a></td><td>-</td><td>Render and share <a href="https://mermaid.js.org/">mermaid</a> diagrams</td></tr>
+    <tr><td><a href="https://bin.harsath.com">bin.harsath.com</a></td><td>-</td><td>Encrypted, self-destructive pastebin</td></tr>
+  </table>
 </body>
 </html>
